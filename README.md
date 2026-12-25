@@ -1,217 +1,203 @@
-# 🛡️ Mail Maskeleme Pro
-
-> E-posta adreslerinizi paylaşırken gizliliğinizi koruyun. Tamamen tarayıcıda çalışan, %100 mobil uyumlu ve açık kaynaklı e-posta maskeleme aracı.
+<!-- Animasyonlu üst banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Mail%20Maskeleme%20Pro&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Gizlili%C4%9Finizi%20koruyarak%20payla%C5%9F%C4%B1n&descAlignY=58&descSize=18" alt="Mail Maskeleme Pro" width="100%">
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
-  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap 5.3">
-  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black" alt="Vanilla JavaScript">
-  <img src="https://img.shields.io/badge/Mobile-100%25-success" alt="Mobile Friendly">
-  <img src="https://img.shields.io/badge/Privacy-Client--Side-blueviolet" alt="Client-Side Privacy">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7952B3&center=true&vCenter=true&width=600&lines=%F0%9F%9B%A1%EF%B8%8F+E-posta+adresinizi+maskeleyin;%E2%9A%A1+Toplu+maskeleme+deste%C4%9Fi;%F0%9F%93%B2+QR+kod+ile+payla%C5%9F%C4%B1m;%F0%9F%94%92+Taray%C4%B1c%C4%B1n%C4%B1zda+%C3%A7al%C4%B1%C5%9F%C4%B1r" alt="Özellikler animasyonu">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="MIT License">
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5.3">
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Vanilla JavaScript">
+  <img src="https://img.shields.io/badge/Mobile-100%25-success?style=for-the-badge" alt="Mobile Friendly">
+  <img src="https://img.shields.io/badge/Privacy-Client--Side-blueviolet?style=for-the-badge" alt="Client-Side Privacy">
+</p>
+
+<p align="center">
+  <a href="#-proje-hakkında">Hakkında</a> •
+  <a href="#-arayüz">Arayüz</a> •
+  <a href="#-özellikler">Özellikler</a> •
+  <a href="#-kurulum">Kurulum</a> •
+  <a href="#-nasıl-kullanılır">Kullanım</a> •
+  <a href="#-gizlilik-ve-veri-politikası">Gizlilik</a> •
+  <a href="#-katkıda-bulunma">Katkı</a> •
+  <a href="#-geliştirenler">Geliştirenler</a>
 </p>
 
 ---
 
-## 📑 İçindekiler
-
-- [📖 Proje Hakkında](#proje-hakkinda)
-- [✨ Özellikler](#ozellikler)
-- [🚀 Canlı Demo ve Kurulum](#canli-demo-ve-kurulum)
-- [🧭 Nasıl Kullanılır?](#nasil-kullanilir)
-  - [Tek E-posta Maskeleme](#tek-e-posta-maskeleme)
-  - [Toplu E-posta Maskeleme](#toplu-e-posta-maskeleme)
-  - [QR Kod ile Paylaşım](#qr-kod-ile-paylasim)
-- [🛠️ Teknoloji Yığını](#teknoloji-yigini)
-- [📁 Proje Yapısı](#proje-yapisi)
-- [🔐 Gizlilik ve Veri Politikası](#gizlilik-ve-veri-politikasi)
-- [🤝 Katkıda Bulunma](#katkida-bulunma)
-- [👥 Geliştirenler](#gelistirenler)
-- [📜 Sürüm Geçmişi](#surum-gecmisi)
-- [📄 Lisans](#lisans)
-- [🙏 Teşekkürler](#tesekkurler)
-
----
-
-<a id="proje-hakkinda"></a>
 ## 📖 Proje Hakkında
 
-**Mail Maskeleme Pro**, e-posta adreslerinizi internet ortamında paylaşmanız gerektiğinde adresin tamamını göstermek yerine belirli karakterlerini koruyarak geri kalan kısmı yıldız (`*`) karakterleriyle gizleyen ücretsiz bir web uygulamasıdır.
-
-Bir web sitesinde, forumda, yorum alanında veya ekran görüntüsünde e-posta adresinizi paylaşırken kişisel bilgilerinizin tamamını açıkça göstermek zorunda kalmazsınız.
-
-**Örnek maskeleme:**
+**Mail Maskeleme Pro**, e-posta adresinizi internette paylaşmanız gerektiğinde adresin belirli karakterlerini koruyup geri kalanını yıldız (`*`) ile gizleyen ücretsiz ve açık kaynaklı bir web uygulamasıdır. Web sitelerinde, forumlarda, yorum alanlarında veya ekran görüntülerinde adresinizin tamamını göstermek zorunda kalmazsınız.
 
 | Orijinal E-posta | Maskelenmiş E-posta |
 |---|---|
 | `fatmakarpinar46@gmail.com` | `f************6@gmail.com` |
 | `arslanengin3175@gmail.com` | `a*************5@gmail.com` |
 
-Maskeleme işlemi, e-posta adresinin belirli bölümlerini gizleyerek paylaşım sırasında görünürlüğünü azaltır. Böylece adresin tanınabilirliği korunurken doğrudan kopyalanması zorlaştırılır.
-
-> **Gizlilik önceliği:** Uygulama tüm maskeleme işlemlerini kullanıcının tarayıcısında gerçekleştirir. E-posta adresleri herhangi bir uygulama sunucusuna gönderilmez.
+> [!NOTE]
+> Tüm maskeleme işlemleri tarayıcınızda gerçekleşir. E-posta adresleri herhangi bir uygulama sunucusuna gönderilmez.
 
 ---
 
-<a id="ozellikler"></a>
+## 🖥️ Arayüz
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EnginArslan49/Mail-Maskeleme-Modu/main/arayuzler/001-Anasayfa%20Light%20(Ayd%C4%B1nl%C4%B1k%20Tema).png" alt="Anasayfa - Aydınlık Tema" width="90%">
+  <br>
+  <sub><b>Anasayfa – Aydınlık Tema</b></sub>
+</p>
+
+---
+
 ## ✨ Özellikler
 
 ### 🎯 E-posta Maskeleme
 
 - **5 farklı maskeleme stili:**
-  - İlk + Son karakteri göster.
-  - İlk 2 + Son 2 karakteri göster.
-  - Yalnızca domain bölümünü göster.
-  - Domain bölümünü gizle.
-  - E-posta adresinin tamamını gizle.
-- Tek bir e-posta adresini maskeleme.
-- Yüzlerce e-posta adresini toplu olarak işleme.
-- Virgül, noktalı virgül ve satır sonu ile ayrılmış girişleri destekleme.
-- `@` kontrolü, boş giriş ve kısa adres doğrulaması.
-- Anlaşılır hata mesajları ve kullanıcı yönlendirmeleri.
+  - İlk + son karakteri göster
+  - İlk 2 + son 2 karakteri göster
+  - Yalnızca domain bölümünü göster
+  - Domain bölümünü gizle
+  - Adresin tamamını gizle
+- Tekli ve yüzlerce adresi kapsayan toplu işleme
+- Virgül, noktalı virgül ve satır sonu ile ayrılmış giriş desteği
+- `@` kontrolü, boş giriş ve kısa adres doğrulaması
+- Anlaşılır hata mesajları ve yönlendirmeler
 
-### 📱 Arayüz ve Kullanıcı Deneyimi
+<details>
+<summary><b>📱 Arayüz ve Kullanıcı Deneyimi</b></summary>
+<br>
 
-- **3 adımlı sihirbaz:** Mod → Giriş → Sonuç.
-- Bootstrap 5.3 tabanlı responsive arayüz.
-- Mobil, tablet ve masaüstü ekranlarla uyumlu tasarım.
-- Mobil cihazlar için offcanvas menü.
-- Kolay kullanım sağlayan dokunmatik kontroller.
-- Karanlık ve aydınlık tema desteği.
-- Tema tercihinin `localStorage` üzerinde saklanması.
-- Her adımda geri dönüş imkânı.
-- Sonuç ekranında yeniden maskeleme seçenekleri.
-- Toast bildirimleri ve animasyonlu geçişler.
+- **3 adımlı sihirbaz:** Mod → Giriş → Sonuç
+- Mobil, tablet ve masaüstüne uyumlu Bootstrap 5.3 arayüzü
+- Mobil cihazlar için offcanvas menü ve dokunmatik kontroller
+- Karanlık/aydınlık tema (tercih `localStorage` üzerinde saklanır)
+- Her adımda geri dönüş ve sonuç ekranında yeniden maskeleme
+- Toast bildirimleri ve animasyonlu geçişler
 
-### 📲 QR Kod İşlemleri
+</details>
 
-- Maskelenmiş veya maskelenmemiş e-posta adresi için QR kod oluşturma.
-- Maskesiz ↔ Maskeli görünüm seçeneği.
-- Tekli ve toplu QR kod desteği.
-- QR kodları PNG formatında indirme.
-- Tüm QR kodlarını toplu olarak indirme.
+<details>
+<summary><b>📲 QR Kod İşlemleri</b></summary>
+<br>
 
-### 💾 Geçmiş ve Veri Yönetimi
+- Maskeli veya maskesiz adres için QR kod oluşturma
+- Maskesiz ↔ Maskeli görünüm seçeneği
+- Tekli ve toplu QR kod desteği
+- PNG olarak tek tek veya toplu indirme
 
-- `localStorage` tabanlı işlem geçmişi.
-- Son 50 kaydı saklama.
-- CSV formatında dışa aktarma.
-- Excel uyumlu, UTF-8 BOM destekli CSV çıktısı.
-- JSON formatında dışa aktarma.
-- Kullanıcı onayıyla geçmişi temizleme.
-- Verilerin nerede saklandığını ve nasıl silinebileceğini açıklayan bilgilendirme alanı.
+</details>
 
-### 🔒 Güvenlik ve Gizlilik
+<details>
+<summary><b>💾 Geçmiş ve Veri Yönetimi</b></summary>
+<br>
 
-- İstemci tarafında çalışan uygulama mimarisi.
-- E-posta verilerini uygulama sunucusuna göndermeme.
-- Harici API gerektirmeyen maskeleme mantığı.
-- HTML çıktılarında XSS riskini azaltmak için `escapeHtml` kullanımı.
-- Harici bağlantılarda `rel="noopener noreferrer"` kullanımı.
-- Kullanıcı verilerinin tarayıcı depolaması üzerinden yönetilmesi.
+- `localStorage` tabanlı işlem geçmişi (son 50 kayıt)
+- Excel uyumlu, UTF-8 BOM destekli CSV dışa aktarma
+- JSON dışa aktarma
+- Kullanıcı onayıyla geçmişi temizleme
+- Verilerin nerede saklandığını açıklayan bilgilendirme alanı
 
-### 👨‍💻 Geliştirenler Menüsü
+</details>
 
-- Proje sahibi ve katkıda bulunan bilgileri.
-- GitHub profili bağlantıları.
-- E-posta iletişim bağlantıları.
-- YouTube kanal bağlantısı.
-- Harici bağlantıların yeni sekmede açılması.
+<details>
+<summary><b>🔒 Güvenlik</b></summary>
+<br>
 
----
+- İstemci tarafında çalışan mimari
+- Harici API gerektirmeyen maskeleme mantığı
+- XSS riskini azaltmak için `escapeHtml` kullanımı
+- Harici bağlantılarda `rel="noopener noreferrer"`
 
-<a id="canli-demo-ve-kurulum"></a>
-## 🚀 Canlı Demo ve Kurulum
+</details>
 
-### Projeyi Yerel Ortamda Çalıştırma
+<details>
+<summary><b>👨‍💻 Geliştirenler Menüsü</b></summary>
+<br>
 
-Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz.
+- Proje sahibi ve katkıda bulunan bilgileri
+- GitHub, e-posta ve YouTube bağlantıları
+- Harici bağlantıların yeni sekmede açılması
 
-**1. Depoyu klonlayın:**
-
-```bash
-git clone https://github.com/ftmkarpinar/mail-maskeleme-pro.git
-```
-
-**2. Proje dizinine geçin:**
-
-```bash
-cd mail-maskeleme-pro
-```
-
-**3. Uygulamayı başlatın:**
-
-Proje klasöründeki `index.html` dosyasını herhangi bir güncel web tarayıcısında açın.
-
-### Sistem Gereksinimleri
-
-- Güncel bir web tarayıcısı (Chrome, Edge, Firefox vb.).
-- İnternet bağlantısı (CDN üzerinden yüklenen kütüphaneler için).
-- HTML, CSS ve JavaScript desteği.
-
-> **Bilgilendirme:** QR kod üretimi, Bootstrap ve ikonlar CDN üzerinden yüklenir. Bu nedenle ilgili kaynakların yüklenebilmesi için internet bağlantısı gerekir. Uygulamanın temel maskeleme işlemleri harici sunucuya ihtiyaç duymaz.
+</details>
 
 ---
 
-<a id="nasil-kullanilir"></a>
+## 🚀 Kurulum
+
+```bash
+# 1. Depoyu klonlayın
+git clone https://github.com/EnginArslan49/Mail-Maskeleme-Modu.git
+
+# 2. Proje dizinine geçin
+cd Mail-Maskeleme-Modu
+```
+
+**3.** `index.html` dosyasını güncel bir tarayıcıda (Chrome, Edge, Firefox vb.) açın.
+
+> [!IMPORTANT]
+> Bootstrap, ikonlar ve QR kod kütüphanesi CDN üzerinden yüklendiği için internet bağlantısı gerekir. Temel maskeleme işlemi harici bir sunucuya ihtiyaç duymaz.
+
+---
+
 ## 🧭 Nasıl Kullanılır?
 
-<a id="tek-e-posta-maskeleme"></a>
-### 1. Tek E-posta Maskeleme
+```mermaid
+flowchart LR
+    A([🎛️ Mod Seç]) --> B([✍️ E-posta Gir]) --> C([✅ Sonuç])
+    C --> D[📋 Kopyala]
+    C --> E[📲 QR İndir]
+```
 
-1. Uygulamayı açın.
-2. **Tek E-posta** kartını seçin.
-3. Maskelemek istediğiniz e-posta adresini girin.
-4. Kullanmak istediğiniz maskeleme stilini belirleyin.
-5. **Maskele** butonuna tıklayın.
-6. Oluşturulan sonucu kopyalayın veya QR kod olarak indirin.
+### 1️⃣ Tek E-posta Maskeleme
 
-<a id="toplu-e-posta-maskeleme"></a>
-### 2. Toplu E-posta Maskeleme
+1. **Tek E-posta** kartını seçin.
+2. E-posta adresinizi girin ve maskeleme stilini belirleyin.
+3. **Maskele** butonuna tıklayın.
+4. Sonucu kopyalayın veya QR kod olarak indirin.
 
-1. Uygulamada **Toplu** seçeneğini açın.
-2. E-posta adreslerini metin alanına yapıştırın.
-3. Adresleri satır satır, virgülle veya noktalı virgülle ayırın.
-4. **Hepsini Maskele** butonuna tıklayın.
-5. Tüm maskelenmiş sonuçları görüntüleyin.
-6. İhtiyaç duyduğunuz sonuçları kopyalayın veya QR kodlarını indirin.
+### 2️⃣ Toplu E-posta Maskeleme
 
-<a id="qr-kod-ile-paylasim"></a>
-### 3. QR Kod ile Paylaşım
+1. **Toplu** seçeneğini açın.
+2. Adresleri satır satır, virgülle veya noktalı virgülle ayırarak yapıştırın.
+3. **Hepsini Maskele** butonuna tıklayın.
+4. Sonuçları kopyalayın veya QR kodlarını indirin.
 
-1. Sağ üst köşedeki menüyü açın.
-2. QR bölümüne gidin.
-3. Maskesiz ↔ Maskeli kaydırıcısını kullanarak istediğiniz görünümü seçin.
-4. Oluşturulan QR kodunu görüntüleyin.
-5. QR kodlarını tek tek veya **Tümünü İndir** seçeneğiyle PNG formatında kaydedin.
+### 3️⃣ QR Kod ile Paylaşım
+
+1. Sağ üstteki menüden QR bölümüne gidin.
+2. Maskesiz ↔ Maskeli kaydırıcısıyla görünümü seçin.
+3. QR kodlarını tek tek veya **Tümünü İndir** ile PNG olarak kaydedin.
 
 ---
 
-<a id="teknoloji-yigini"></a>
 ## 🛠️ Teknoloji Yığını
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github" alt="Teknolojiler">
+</p>
 
 | Katman | Kullanılan Teknolojiler |
 |---|---|
 | HTML | HTML5, semantik HTML, Open Graph, SVG Favicon |
 | CSS | Bootstrap 5.3, özel CSS, CSS değişkenleri, animasyonlar |
-| JavaScript | Vanilla JavaScript, ES6+ |
+| JavaScript | Vanilla JavaScript (ES6+) |
 | QR Kod | qrcodejs |
 | Veri Saklama | localStorage |
 | Dışa Aktarma | CSV, JSON |
 | Arayüz | Responsive tasarım, Offcanvas, Toast |
-| Bağımlılıklar | CDN üzerinden yüklenen kütüphaneler |
-
-**Teknik yaklaşım:** Uygulamanın temel işlevleri Vanilla JavaScript ile gerçekleştirilmiştir. Maskeleme işlemi için bir backend veya veritabanı gerektirmez.
 
 ---
 
-<a id="proje-yapisi"></a>
 ## 📁 Proje Yapısı
 
 ```text
-mail-maskeleme-pro/
-│
-├── arayuzler       # Projenin arayüz görsellerinin bulunduğu klasör
-├── index.html      # Uygulamanın ana sayfası ve arayüz yapısı
+Mail-Maskeleme-Modu/
+├── arayuzler/      # Arayüz görselleri
+├── index.html      # Ana sayfa ve arayüz yapısı
 ├── style.css       # Özel stiller, temalar ve animasyonlar
 ├── app.js          # Maskeleme, QR kod, geçmiş ve uygulama mantığı
 └── README.md       # Proje dokümantasyonu
@@ -219,164 +205,97 @@ mail-maskeleme-pro/
 
 ---
 
-<a id="gizlilik-ve-veri-politikasi"></a>
 ## 🔐 Gizlilik ve Veri Politikası
 
-Mail Maskeleme Pro, gizlilik odaklı bir uygulama olarak tasarlanmıştır.
+| | İlke | Açıklama |
+|:-:|---|---|
+| ❌ | Uygulama sunucusu yok | Adresler uygulamanın sunucusuna gönderilmez |
+| ❌ | Maskeleme API’si yok | İşlem harici bir API ile yapılmaz |
+| ❌ | Takip sistemi yok | Analytics, takip pikseli veya reklam izleme kullanılmaz |
+| ✅ | Yerel saklama | Geçmiş ve tema tercihi `localStorage` alanında tutulur |
+| ✅ | Kontrol sizde | Veriler istediğiniz zaman silinebilir |
 
-Uygulamanın veri yönetimi yaklaşımı:
+Kayıtlar yalnızca ilgili tarayıcıda saklanır; başka cihazlardan otomatik erişilemez. Silmek için menüdeki **Geçmişi Temizle** seçeneğini veya tarayıcınızın site verileri ayarlarını kullanın.
 
-- ❌ **Uygulama sunucusu yok:** E-posta adresleri uygulamanın kendi sunucusuna gönderilmez.
-- ❌ **Maskeleme API'si yok:** Maskeleme işlemi harici bir API üzerinden gerçekleştirilmez.
-- ❌ **Takip sistemi yok:** Proje kapsamında analytics, takip pikseli veya reklam izleme sistemi kullanılmaz.
-- ✅ **Yerel veri saklama:** İşlem geçmişi ve tema tercihi tarayıcının `localStorage` alanında tutulur.
-- ✅ **Veri kontrolü kullanıcıda:** Geçmiş, uygulamadaki temizleme seçeneği veya tarayıcı ayarları üzerinden silinebilir.
-
-### Veriler Nerede Saklanır?
-
-Uygulama tarafından `localStorage` alanına kaydedilen veriler, ilgili tarayıcı ve site ortamında saklanır. Bu verilere başka bir cihazdan otomatik olarak erişilemez.
-
-### Veriler Nasıl Silinir?
-
-1. Uygulamanın menüsünden **Geçmişi Temizle** seçeneğini kullanabilirsiniz.
-2. Alternatif olarak tarayıcınızın site verileri ayarlarından ilgili siteye ait yerel verileri temizleyebilirsiniz.
-
-> **Güvenlik notu:** E-posta maskeleme, kişisel verilerin görünürlüğünü azaltmaya yardımcı olur; ancak anonimlik veya mutlak güvenlik garantisi sağlamaz. QR kodun maskesiz görünümde oluşturulması hâlinde orijinal e-posta adresi QR kod içeriğinde bulunabilir. Paylaşmadan önce QR kodun hangi veriyi içerdiğini kontrol edin.
+> [!WARNING]
+> Maskeleme, kişisel verilerin görünürlüğünü azaltır; anonimlik veya mutlak güvenlik garantisi vermez. **Maskesiz** QR kod orijinal e-posta adresini içerebilir. Paylaşmadan önce QR kodun içeriğini kontrol edin.
 
 ---
 
-<a id="katkida-bulunma"></a>
 ## 🤝 Katkıda Bulunma
 
-Mail Maskeleme Pro'nun geliştirilmesine katkıda bulunmak isteyen geliştiricilerin katkıları memnuniyetle karşılanır.
-
-Katkıda bulunmak için aşağıdaki adımları izleyebilirsiniz:
-
-**1.** Depoyu fork'layın.
-
-**2.** Yeni bir geliştirme dalı oluşturun:
+Katkılarınız memnuniyetle karşılanır.
 
 ```bash
+# Depoyu fork'layıp klonladıktan sonra
 git checkout -b ozellik/yeni-ozellik
-```
-
-**3.** Değişikliklerinizi commit edin:
-
-```bash
 git commit -m "feat: yeni özellik eklendi"
-```
-
-**4.** Dalınızı GitHub'a gönderin:
-
-```bash
 git push origin ozellik/yeni-ozellik
+# Ardından GitHub üzerinden Pull Request açın
 ```
-
-**5.** GitHub üzerinden Pull Request oluşturun.
-
-### Commit Mesajı Kuralları
 
 | Önek | Açıklama |
 |---|---|
-| `feat:` | Yeni özellik ekleme |
+| `feat:` | Yeni özellik |
 | `fix:` | Hata düzeltme |
 | `docs:` | Dokümantasyon değişikliği |
-| `style:` | Kodun çalışma mantığını değiştirmeyen biçimlendirme |
+| `style:` | Çalışma mantığını değiştirmeyen biçimlendirme |
 | `refactor:` | Kod iyileştirme ve yeniden düzenleme |
 
-Katkı göndermeden önce mevcut kod yapısını incelemeniz ve değişikliklerin uygulamanın mevcut işlevlerini bozmadığından emin olmanız önerilir.
+Katkı göndermeden önce mevcut işlevlerin bozulmadığından emin olun.
 
 ---
 
-<a id="gelistirenler"></a>
 ## 👥 Geliştirenler
 
-### 👑 Proje Sahibi – Fatma KARPINAR
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ftmkarpinar"><img src="https://github.com/ftmkarpinar.png" width="100" alt="Fatma Karpınar"></a>
+      <br><b>👑 Fatma KARPINAR</b>
+      <br><sub>Proje Sahibi</sub>
+      <br><a href="https://github.com/ftmkarpinar">@ftmkarpinar</a>
+      <br><a href="mailto:ftmkarpinar46@gmail.com">ftmkarpinar46@gmail.com</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/EnginArslan49"><img src="https://github.com/EnginArslan49.png" width="100" alt="Engin Arslan"></a>
+      <br><b>🛠️ Engin ARSLAN</b>
+      <br><sub>Katkıda Bulunan</sub>
+      <br><a href="https://github.com/EnginArslan49">@EnginArslan49</a>
+      <br><a href="mailto:arslanengin3175@gmail.com">arslanengin3175@gmail.com</a>
+      <br><a href="https://www.youtube.com/@ramkafe">▶️ @ramkafe</a>
+    </td>
+  </tr>
+</table>
 
-**GitHub:** [@ftmkarpinar](https://github.com/ftmkarpinar)
+**Fatma Karpınar:** Orijinal maskeleme fikri ve temel `maskEmail()` fonksiyonu.
 
-**E-posta:** [ftmkarpinar46@gmail.com](mailto:ftmkarpinar46@gmail.com)
-
-Orijinal maskeleme fikrinin ve temel `maskEmail()` fonksiyonunun sahibidir.
-
-### 🛠️ Katkıda Bulunan – Engin ARSLAN
-
-**GitHub:** [@EnginArslan49](https://github.com/EnginArslan49)
-
-**E-posta:** [arslanengin3175@gmail.com](mailto:arslanengin3175@gmail.com)
-
-**YouTube:** [@ramkafe](https://www.youtube.com/@ramkafe)
-
-**Katkı alanları:**
-
-- Kullanıcı arayüzünün modernleştirilmesi.
-- 3 adımlı sihirbaz akışının geliştirilmesi.
-- 5 farklı maskeleme stilinin uygulanması.
-- Tekli ve toplu e-posta işleme altyapısı.
-- QR kod entegrasyonu ve PNG indirme özellikleri.
-- `localStorage` tabanlı geçmiş yönetimi.
-- CSV ve JSON dışa aktarma özellikleri.
-- Geliştirenler menüsünün oluşturulması.
-- SEO, AEO ve GEO odaklı düzenlemeler.
-- Mobil uyumluluk ve kullanıcı deneyimi iyileştirmeleri.
+**Engin Arslan:** Arayüzün modernleştirilmesi, 3 adımlı sihirbaz, 5 maskeleme stili, tekli/toplu işleme, QR kod ve PNG indirme, geçmiş yönetimi, CSV/JSON dışa aktarma, Geliştirenler menüsü, SEO/AEO/GEO düzenlemeleri ve mobil uyumluluk iyileştirmeleri.
 
 ---
 
-<a id="surum-gecmisi"></a>
-## 📜 Sürüm Geçmişi
-
-### v2.0.0 – Tam Kapsamlı Sürüm
-
-- ✅ Bootstrap 5.3 tabanlı modern arayüz.
-- ✅ 3 adımlı sihirbaz sistemi.
-- ✅ 5 farklı e-posta maskeleme stili.
-- ✅ Tekli ve toplu e-posta işleme.
-- ✅ QR kod oluşturma ve PNG indirme.
-- ✅ Maskesiz/Maskeli QR kod seçeneği.
-- ✅ `localStorage` tabanlı işlem geçmişi.
-- ✅ CSV ve JSON dışa aktarma.
-- ✅ Karanlık ve aydınlık tema desteği.
-- ✅ Geliştirenler menüsü.
-- ✅ SEO, AEO ve GEO odaklı düzenlemeler.
-- ✅ Mobil uyumlu responsive tasarım.
-
-### v1.0.0 – Başlangıç Sürümü
-
-**Geliştirici:** Fatma Karpınar
-
-- ✅ İlk e-posta maskeleme işlevi.
-- ✅ İlk + Son karakter maskeleme stili.
-- ✅ Temel `index.html` ve `app.js` yapısı.
-- ✅ Sabit e-posta adresiyle demo uygulaması.
-
----
-
-<a id="lisans"></a>
 ## 📄 Lisans
 
-Bu proje [MIT Lisansı](https://opensource.org/licenses/MIT) altında yayımlanmıştır.
-
-MIT Lisansı kapsamında projeyi kullanabilir, inceleyebilir, değiştirebilir ve dağıtabilirsiniz. Kullanım ve dağıtım sırasında lisans koşullarına uyulması gerekir.
+Bu proje [MIT Lisansı](https://opensource.org/licenses/MIT) altında yayımlanmıştır. Lisans koşullarına uyarak projeyi kullanabilir, inceleyebilir, değiştirebilir ve dağıtabilirsiniz.
 
 ---
 
-<a id="tesekkurler"></a>
 ## 🙏 Teşekkürler
 
-Projenin geliştirilmesinde kullanılan açık kaynak teknolojilere ve katkı sağlayan topluluklara teşekkür ederiz.
-
-- [Bootstrap](https://getbootstrap.com/) – Responsive arayüz altyapısı.
-- [Bootstrap Icons](https://icons.getbootstrap.com/) – İkon kütüphanesi.
-- [qrcodejs](https://github.com/davidshimjs/qrcodejs) – QR kod oluşturma kütüphanesi.
-- [MDN Web Docs](https://developer.mozilla.org/) – HTML, CSS ve JavaScript dokümantasyonu.
-- Tüm açık kaynak yazılım topluluğu.
+- [Bootstrap](https://getbootstrap.com/) – Responsive arayüz altyapısı
+- [Bootstrap Icons](https://icons.getbootstrap.com/) – İkon kütüphanesi
+- [qrcodejs](https://github.com/davidshimjs/qrcodejs) – QR kod oluşturma
+- [MDN Web Docs](https://developer.mozilla.org/) – Dokümantasyon
+- Tüm açık kaynak yazılım topluluğu
 
 ---
 
 <p align="center">
-  <strong>Mail Maskeleme Pro</strong>
+  ⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın!
   <br>
-  Gizliliğinizi koruyarak paylaşın.
-  <br><br>
-  <sub>Fatma Karpınar tarafından başlatılmış, Engin Arslan katkılarıyla geliştirilmiştir.</sub>
+  <sub>Fatma Karpınar tarafından başlatılmış, Engin Arslan’ın katkılarıyla geliştirilmiştir.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" width="100%">
 </p>
